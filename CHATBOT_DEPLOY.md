@@ -20,20 +20,27 @@ The browser does **not** receive the Ollama bearer token. The public endpoint ow
 
 ## Homelab VM notes
 
-The GPU-backed VM created for this is:
+Current production backend:
+
+- Proxmox VM: `113`
+- Name: `neon-bigscreen`
+- LAN IP: `192.168.1.225`
+- Public tunnel route: `ollama.batmap.win` → `http://192.168.1.225:8080`
+- Proxy service: `portfolio-ollama-proxy.service`
+- Proxy code: `/opt/portfolio-ollama-proxy/server.py`
+- Public endpoint for this static site: `/api/portfolio-chat`
+- Model: `gemma3:4b` via local Ollama on VM113
+- CORS allows `https://willcoded0.github.io` for GitHub Pages visitors.
+
+Previous GPU-backed backend, now retired/stale:
 
 - Proxmox VM: `112`
 - Name: `gpu-llm`
-- Current LAN IP observed during setup: `192.168.1.223`
-- Public tunnel route: `ollama.batmap.win` → `http://192.168.1.223:8080`
-- Proxy service: `portfolio-ollama-proxy.service`
-- Proxy code: `/opt/portfolio-ollama-proxy/server.py`
-- Auth token env file for private `/api/chat`: `/etc/portfolio-ollama-proxy.env`
-- Public endpoint for this static site: `/api/portfolio-chat`
-- Model: `qwen2.5:3b`
-- GPU passthrough fix: use `hostpci0: 0000:0a:00,pcie=1,rombar=0`
-- Do **not** use `x-vga=1` for this compute-only Ollama VM.
-- Do **not** attach the dynamic GPU hook used earlier for OpenClaw.
+- Last known LAN IP: `192.168.1.223`
+- Previous route: `ollama.batmap.win` → `http://192.168.1.223:8080`
+- Previous proxy service: `portfolio-ollama-proxy.service`
+- Previous proxy code: `/opt/portfolio-ollama-proxy/server.py`
+- Previous model: `qwen2.5:3b`
 
 ## Validation
 
