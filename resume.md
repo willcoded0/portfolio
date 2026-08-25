@@ -48,13 +48,8 @@ Waco, TX · Minor in Data Science · GPA ~3.5
 - Connected a static GitHub Pages site to a self-hosted Ollama/Qwen model through a Cloudflare Tunnel proxy that owns CORS, rate limiting, prompt policy, and output caps, so the model host and token are never exposed to the browser.
 - *Tech: JavaScript, REST API, Cloudflare Tunnel, Ollama/Qwen, GitHub Pages*
 
-**Game-Server Infrastructure & Live Dashboard** — github.com/willcoded0/minecraft-dynmap-cloudflare-tunnel
-- Hosted a large modded Minecraft server on Linux (Proxmox/Debian) with a custom Python status dashboard that parses logs for player status, join/leave events, and playtime.
-- Embedded Dynmap and exposed a recruiter-safe view via Cloudflare Tunnel; automated backups.
-- *Tech: Linux, Python, Systemd, Dynmap, Cloudflare Tunnel, DNS*
-
-**Spanning Wallpaper Plugin** *(master list; dropped from one-page version for space)* — github.com/willcoded0/spanning-wallpaper
-- Built a Quickshell/Noctalia plugin that treats multiple monitors as one canvas and crops the correct slice per display, with caching, IPC controls, auto-rotation, and optional AI upscaling.
+**Spanning Wallpaper Plugin** — github.com/willcoded0/spanning-wallpaper
+- Built a Quickshell/Noctalia plugin that treats multiple monitors as one canvas and crops the correct slice per display, with cached thumbnails, IPC controls, auto-rotation, and optional AI upscaling.
 - *Tech: QML, Quickshell, ImageMagick, Real-ESRGAN*
 
 ## Technical Skills

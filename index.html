@@ -1334,30 +1334,6 @@
           </div>
         </div>
 
-        <!-- Minecraft + Cloudflare -->
-        <div class="project-card fade-in">
-          <div class="project-image">
-            <span class="project-icon">🎮</span>
-          </div>
-          <div class="project-content">
-            <div class="project-tags">
-              <span class="project-tag">Cloudflare Tunnel</span>
-              <span class="project-tag">Dynmap</span>
-              <span class="project-tag">DNS</span>
-              <span class="project-tag">Ops</span>
-            </div>
-            <h3 class="project-title">Game-Server Infrastructure & Live Dashboard</h3>
-            <p class="project-description">
-              Linux-hosted modded Minecraft (Cobblemon) server on Proxmox/Debian with a custom Python
-              status dashboard. Parses server logs for player status, join/leave events, and playtime,
-              embeds Dynmap, runs backups, and exposes a recruiter-safe view through Cloudflare Tunnel.
-            </p>
-            <a href="https://github.com/willcoded0/minecraft-dynmap-cloudflare-tunnel" class="project-link" target="_blank">
-              View Repository
-            </a>
-          </div>
-        </div>
-
         <!-- Desktop/QML Plugin -->
         <div class="project-card fade-in">
           <div class="project-image">
@@ -1406,21 +1382,6 @@
             <li>GPU-backed VM keeps inference local while still giving visitors an interactive demo.</li>
           </ul>
           <div class="case-proof"><span>GitHub Pages</span><span>Cloudflare Tunnel</span><span>Ollama/Qwen</span><span>Proxy API</span></div>
-        </article>
-
-        <article class="case-card fade-in">
-          <p class="case-kicker">Live Ops Dashboard</p>
-          <h3 class="case-title">Minecraft Dashboard: Logs, Dynmap, and Resume-Safe Views</h3>
-          <p class="case-copy">
-            The Minecraft project is not just a hosted map. I built a companion dashboard that turns server files and logs into useful live status while keeping the recruiter-facing version clean.
-          </p>
-          <ul class="case-list">
-            <li>Parses Minecraft logs for online players, join/leave events, chat, and playtime totals.</li>
-            <li>Reads modded season state from <code>seasons.dat</code> and displays current season progress.</li>
-            <li>Embeds Dynmap centered on the main city and exposes it through Cloudflare Tunnel.</li>
-            <li>Maintains two views: friends get live chat, recruiters get <code>/resume</code> with chat removed at render and API levels.</li>
-          </ul>
-          <div class="case-proof"><span>Python HTTP server</span><span>Systemd</span><span>Dynmap</span><span>Log parsing</span></div>
         </article>
 
         <article class="case-card fade-in">
