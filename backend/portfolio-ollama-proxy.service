@@ -1,0 +1,15 @@
+[Unit]
+Description=Portfolio Ollama Proxy for public resume chatbot
+After=network-online.target ollama.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/portfolio-ollama-proxy/server.py
+WorkingDirectory=/opt/portfolio-ollama-proxy
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
