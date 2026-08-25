@@ -11,8 +11,8 @@ https://ollama.batmap.win/api/portfolio-chat
 ```mermaid
 flowchart LR
   Visitor[GitHub Pages visitor] -->|POST /api/portfolio-chat| Tunnel[Cloudflare Tunnel: ollama.batmap.win]
-  Tunnel --> Proxy[portfolio-ollama-proxy on gpu-llm VM]
-  Proxy --> Ollama[Ollama on gpu-llm VM]
+  Tunnel --> Proxy[portfolio-ollama-proxy on gpu-portfolio VM]
+  Proxy --> Ollama[Ollama on gpu-portfolio VM]
   Ollama --> GPU[RTX 4070 passthrough]
 ```
 
@@ -20,27 +20,36 @@ The browser does **not** receive the Ollama bearer token. The public endpoint ow
 
 ## Homelab VM notes
 
-Current production backend:
+Current production backend (dedicated, always-on):
 
-- Proxmox VM: `113`
-- Name: `neon-bigscreen`
+- Proxmox VM: `114`
+- Name: `gpu-portfolio`
+- OS: Debian 13 (minimal, headless), `linux-image-amd64` kernel + Debian `nvidia-driver` DKMS
 - LAN IP: `192.168.1.225`
-- Public tunnel route: `ollama.batmap.win` → `http://192.168.1.225:8080`
+- Public tunnel route: `ollama.batmap.win` -> `http://192.168.1.225:8080`
 - Proxy service: `portfolio-ollama-proxy.service`
 - Proxy code: `/opt/portfolio-ollama-proxy/server.py`
 - Public endpoint for this static site: `/api/portfolio-chat`
-- Model: `gemma3:4b` via local Ollama on VM113
+- Model: `qwen3:8b` via local Ollama
+- `onboot: 1`, so it comes back automatically after a host reboot
 - CORS allows `https://willcoded0.github.io` for GitHub Pages visitors.
 
-Previous GPU-backed backend, now retired/stale:
+## GPU sharing with KDE bigscreen (VM113)
 
-- Proxmox VM: `112`
-- Name: `gpu-llm`
-- Last known LAN IP: `192.168.1.223`
-- Previous route: `ollama.batmap.win` → `http://192.168.1.223:8080`
-- Previous proxy service: `portfolio-ollama-proxy.service`
-- Previous proxy code: `/opt/portfolio-ollama-proxy/server.py`
-- Previous model: `qwen2.5:3b`
+Only one guest can hold the RTX 4070 at a time, so VM113 `neon-bigscreen` and VM114 `gpu-portfolio`
+are mutually exclusive. VM114 shares the `192.168.1.225` address so the Cloudflare tunnel route stays
+valid in both directions. Use the helper on the Proxmox host:
+
+```bash
+gpuswitch status      # show which VM currently holds the GPU
+gpuswitch bigscreen   # stop VM114, start VM113 (chatbot goes offline)
+gpuswitch portfolio   # stop VM113, start VM114 (chatbot back online)
+```
+
+Retired backends:
+
+- VM `113` `neon-bigscreen` previously hosted the proxy on `gemma3:4b`. It is now bigscreen only.
+- VM `112` `gpu-llm` (`qwen2.5:3b`) has been deleted.
 
 ## Validation
 
