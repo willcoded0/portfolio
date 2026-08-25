@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>William Hall — Resume</title>
+  <meta name="description" content="Resume of William Hall, Baylor MIS student focused on cybersecurity, infrastructure, automation, and business intelligence.">
+  <style>
+    :root {
+      --ink: #14181f;
+      --muted: #444c57;
+      --accent: #0b5fff;
+      --line: #d7dce3;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: #eef1f5;
+      line-height: 1.34;
+      font-size: 10pt;
+    }
+    .toolbar {
+      max-width: 8.5in;
+      margin: 12px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      padding: 0 8px;
+    }
+    .toolbar a, .toolbar button {
+      font: inherit;
+      font-size: 9.5pt;
+      text-decoration: none;
+      color: #fff;
+      background: var(--accent);
+      border: none;
+      border-radius: 5px;
+      padding: 7px 14px;
+      cursor: pointer;
+    }
+    .toolbar a.ghost { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+    .page {
+      max-width: 8.5in;
+      margin: 12px auto 40px;
+      background: #fff;
+      padding: 0.5in 0.62in;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 12px; }
+    h1 { font-size: 21pt; letter-spacing: 0.3px; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 10.5pt; margin-top: 2px; }
+    .contact { margin-top: 6px; font-size: 9.3pt; color: var(--muted); }
+    .contact a { color: var(--muted); text-decoration: none; }
+    .contact span { white-space: nowrap; }
+    .contact .sep { color: var(--line); margin: 0 7px; }
+    section { margin-top: 10px; }
+    h2 {
+      font-size: 10pt;
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+    .summary { color: var(--muted); }
+    .entry { margin-bottom: 7px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .entry-title { font-weight: 700; }
+    .entry-org { color: var(--muted); font-style: italic; }
+    .entry-date { color: var(--muted); font-size: 9.3pt; white-space: nowrap; }
+    ul { list-style: none; margin: 4px 0 0; padding: 0; }
+    li { position: relative; padding-left: 13px; margin-bottom: 2.5px; }
+    li::before { content: "▪"; position: absolute; left: 0; color: var(--accent); font-size: 8pt; top: 1px; }
+    .proj-tech { color: var(--muted); font-style: italic; font-size: 9.2pt; }
+    .skills-row { margin-bottom: 3px; }
+    .skills-row b { display: inline-block; min-width: 118px; color: var(--ink); }
+    .skills-row span { color: var(--muted); }
+    a.inline { color: var(--accent); text-decoration: none; }
+    @media print {
+      body { background: #fff; font-size: 8.9pt; line-height: 1.24; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; margin: 0 auto; max-width: none; padding: 0.32in 0.52in; }
+      section { margin-top: 6px; }
+      h2 { margin-bottom: 4px; padding-bottom: 2px; }
+      .entry { margin-bottom: 5px; }
+      li { margin-bottom: 1px; }
+      ul { margin-top: 2px; }
+      .skills-row { margin-bottom: 2.5px; }
+      a { color: var(--ink); }
+    }
+    @page { size: Letter; margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="ghost">← Portfolio</a>
+    <button onclick="window.print()">Download / Print PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>William Hall</h1>
+      <div class="subtitle">MIS Student · Cybersecurity · Infrastructure · Automation · Business Intelligence</div>
+      <div class="contact">
+        <span>Waco / Hewitt, TX</span><span class="sep">|</span>
+        <span><a href="mailto:will_hall1@baylor.edu">will_hall1@baylor.edu</a></span><span class="sep">|</span>
+        <span><a href="https://www.linkedin.com/in/william-hall-7091572a0/">linkedin.com/in/william-hall</a></span><span class="sep">|</span>
+        <span><a href="https://github.com/willcoded0">github.com/willcoded0</a></span><span class="sep">|</span>
+        <span><a href="https://willcoded0.github.io/portfolio/">willcoded0.github.io/portfolio</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Baylor MIS student (B.B.A., May 2027) with a Data Science minor and hands-on experience
+        across analytics, risk, and self-directed infrastructure. Pairs business-systems coursework
+        with real Linux, networking, virtualization, business intelligence, and AI project work.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Baylor University</span> — B.B.A., Management Information Systems</span>
+          <span class="entry-date">Expected May 2027</span>
+        </div>
+        <div class="entry-org">Waco, TX · Minor in Data Science · GPA ~3.5</div>
+        <ul>
+          <li>Relevant coursework: Information Security, Business Intelligence / QBA, Data Management, Systems Analysis, Analytics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">AI &amp; Data Reporting</span>, <span class="entry-org">Waco Foundation</span></span>
+          <span class="entry-date">2026 – Present</span>
+        </div>
+        <div class="entry-org">Waco, TX · Part-Time</div>
+        <ul>
+          <li>Build Power BI dashboards and reports that turn operational data into clear views for decision-making.</li>
+          <li>Use AI-assisted workflows to organize, clean, and analyze nonprofit data for reporting.</li>
+          <li>Balance part-time reporting work with a full-time MIS course load.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Fraud Analyst (FanDuel)</span>, <span class="entry-org">Support Services Group</span></span>
+          <span class="entry-date">Jul 2025 – Apr 2026</span>
+        </div>
+        <div class="entry-org">Waco, TX</div>
+        <ul>
+          <li>Investigated identity theft, transaction and behavioral anomalies, and AML/compliance cases to protect customer and company assets.</li>
+          <li>Reviewed accounts in a high-volume environment and escalated confirmed risk following established fraud and compliance workflows, using pattern recognition to separate legitimate activity from fraud.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Proxmox Homelab &amp; Self-Hosted Infrastructure</span></span>
+          <span class="entry-date"><a class="inline" href="https://github.com/willcoded0/homelab-infra-proxmox">github.com/willcoded0/homelab-infra-proxmox</a></span>
+        </div>
+        <ul>
+          <li>Run a multi-service Proxmox VE environment with Linux VMs and LXC containers for dashboards, databases, game servers, and AI services.</li>
+          <li>Configured GPU passthrough for accelerated local inference, Pi-hole DNS, backups, Cloudflare Zero Trust access, and documented recovery runbooks.</li>
+        </ul>
+        <div class="proj-tech">Proxmox VE, Linux, LXC/KVM, Docker, Cloudflare Tunnel, Pi-hole, Bash</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Financial Analytics Dashboard</span></span>
+          <span class="entry-date"><a class="inline" href="https://github.com/willcoded0/financial-dashboard">github.com/willcoded0/financial-dashboard</a></span>
+        </div>
+        <ul>
+          <li>Built a local Python/pandas ETL that ingests Capital One and Cash App CSV exports and normalizes them into one transaction model.</li>
+          <li>Automated keyword categorization, duplicate/transfer detection, budgets, recurring-charge and z-score anomaly analysis.</li>
+          <li>Renders a self-contained HTML dashboard with charts and an optional local-LLM finance assistant; data stays local.</li>
+        </ul>
+        <div class="proj-tech">Python, pandas, Plotly, Power BI export, Ollama</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Self-Hosted Portfolio AI Assistant</span></span>
+          <span class="entry-date"><a class="inline" href="https://github.com/willcoded0/portfolio">github.com/willcoded0/portfolio</a></span>
+        </div>
+        <ul>
+          <li>Connected a static GitHub Pages site to a self-hosted Ollama/Qwen model through a Cloudflare Tunnel proxy that owns CORS, rate limiting, prompt policy, and output caps, so the model host and token are never exposed to the browser.</li>
+        </ul>
+        <div class="proj-tech">JavaScript, REST API, Cloudflare Tunnel, Ollama/Qwen, GitHub Pages</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span><span class="entry-title">Game-Server Infrastructure &amp; Live Dashboard</span></span>
+          <span class="entry-date"><a class="inline" href="https://github.com/willcoded0/minecraft-dynmap-cloudflare-tunnel">github.com/willcoded0/minecraft-dynmap-cloudflare-tunnel</a></span>
+        </div>
+        <ul>
+          <li>Hosted a large modded Minecraft server on Linux (Proxmox/Debian) with a custom Python status dashboard that parses logs for player status, join/leave events, and playtime.</li>
+          <li>Embedded Dynmap and exposed a recruiter-safe view via Cloudflare Tunnel; automated backups.</li>
+        </ul>
+        <div class="proj-tech">Linux, Python, Systemd, Dynmap, Cloudflare Tunnel, DNS</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-row"><b>Systems &amp; Infra:</b> <span>Linux (Fedora/Debian/Ubuntu), Proxmox VE, LXC/KVM, Docker, Bash, Cloudflare Zero Trust, DNS/DHCP, Pi-hole, GPU passthrough</span></div>
+      <div class="skills-row"><b>Programming:</b> <span>Python, JavaScript, Node.js, SQL, HTML/CSS, Git/GitHub, REST APIs</span></div>
+      <div class="skills-row"><b>Data &amp; BI:</b> <span>Power BI, pandas, Plotly, ETL pipelines, data cleaning, reporting</span></div>
+      <div class="skills-row"><b>Security &amp; Risk:</b> <span>Fraud investigation, anomaly detection, AML/compliance workflows, risk analysis</span></div>
+      <div class="skills-row"><b>AI &amp; Automation:</b> <span>Ollama / local LLM hosting, OpenAI API, prompt engineering, LLM integration, Playwright/CDP</span></div>
+    </section>
+  </div>
+</body>
+</html>

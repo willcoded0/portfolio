@@ -3,7 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>William Hall | Systems Engineer & Security Analyst</title>
+  <title>William Hall | MIS Student · Cybersecurity, Infrastructure & Automation</title>
+  <meta name="description" content="William Hall — Baylor MIS student (May 2027) working in analytics and risk, with hands-on Linux, Proxmox homelab, networking, automation, business intelligence, and self-hosted AI projects.">
+  <meta name="author" content="William Hall">
+  <meta name="theme-color" content="#05080f">
+  <link rel="canonical" href="https://willcoded0.github.io/portfolio/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="William Hall | MIS Student · Cybersecurity, Infrastructure & Automation">
+  <meta property="og:description" content="Baylor MIS student with real analytics and risk experience plus hands-on Linux, infrastructure, automation, BI, and AI projects.">
+  <meta property="og:url" content="https://willcoded0.github.io/portfolio/">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -1130,6 +1140,7 @@
         <li><a href="#case-studies">Case Studies</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="resume.html" target="_blank" rel="noopener">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -1142,20 +1153,20 @@
         <div class="hero-text">
           <h1>Hi, I'm <span class="highlight">William Hall</span></h1>
           <div class="hero-subtitle">
-            <span>Systems Engineer & Security Analyst</span>
+            <span>MIS Student · Cybersecurity, Infrastructure & Automation</span>
             <span class="cursor"></span>
           </div>
           <p class="hero-description">
-            Building secure infrastructure and protecting digital assets. MIS student at Baylor
-            with 10+ years of systems experience across hardware, Linux, homelab infrastructure,
-            automation, and security-focused operations.
+            Baylor MIS student (May 2027) with hands-on experience in analytics, risk, and
+            self-directed infrastructure. I pair a business-systems background with real Linux,
+            networking, automation, business intelligence, and AI project work.
           </p>
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">
               <span>View Projects</span>
               <span>→</span>
             </a>
-            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <a href="resume.html" target="_blank" rel="noopener" class="btn btn-secondary">↓ Download Resume</a>
           </div>
         </div>
         <div class="terminal-card">
@@ -1175,12 +1186,16 @@
               <span class="terminal-value">Proxmox VE 8.x</span>
             </div>
             <div class="terminal-line">
-              <span class="terminal-label">Uptime: </span>
-              <span class="terminal-value">10+ years in hardware</span>
+              <span class="terminal-label">Role: </span>
+              <span class="terminal-value">MIS @ Baylor · Grad May 2027</span>
             </div>
             <div class="terminal-line">
-              <span class="terminal-label">VMs Running: </span>
-              <span class="terminal-value">Linux, Game Servers, LLMs, Automation</span>
+              <span class="terminal-label">Focus: </span>
+              <span class="terminal-value">Security · Infra · Networking · BI · AI</span>
+            </div>
+            <div class="terminal-line">
+              <span class="terminal-label">Services: </span>
+              <span class="terminal-value">Linux VMs, LLMs, Dashboards, Game Servers</span>
             </div>
             <div class="terminal-line">
               <span class="terminal-label">Network: </span>
@@ -1188,7 +1203,7 @@
             </div>
             <div class="terminal-line">
               <span class="terminal-label">Status: </span>
-              <span class="terminal-value">Seeking Summer 2026 Internship</span>
+              <span class="terminal-value">Open to 2027 internships</span>
             </div>
             <div class="terminal-line">
               <span class="terminal-prompt">$ </span>
@@ -1224,16 +1239,16 @@
           </div>
           <div class="project-content">
             <span class="featured-badge">⭐ FEATURED PROJECT</span>
-            <h3 class="project-title">Homelab Virtualization & Security Infrastructure</h3>
+            <h3 class="project-title">Proxmox Homelab & Self-Hosted Infrastructure</h3>
             <p class="project-description">
-              Enterprise-grade home infrastructure running on Proxmox VE with secure external access,
-              GPU-backed AI workloads, service monitoring, and zero-trust networking principles.
+              A self-directed Proxmox VE environment I run like a small production stack: isolated
+              Linux services, GPU-backed AI workloads, monitoring, backups, and zero-trust remote access.
             </p>
             <ul class="feature-list">
-              <li>Multiple VMs/LXCs running Linux services, dashboards, game servers, and databases</li>
-              <li>GPU passthrough for hardware-accelerated Ollama inference and portfolio chatbot hosting</li>
-              <li>Cloudflare Tunnel for secure, zero-trust service exposure</li>
-              <li>Documented runbooks for storage incidents, DNS/DHCP, backups, and service recovery</li>
+              <li>Linux VMs and LXC containers for dashboards, databases, game servers, and AI services</li>
+              <li>GPU passthrough for hardware-accelerated Ollama inference and the portfolio chatbot</li>
+              <li>Cloudflare Tunnel / Zero Trust for secure access without router port forwarding</li>
+              <li>Documented runbooks for storage pressure, DNS/DHCP, backups, and service recovery</li>
             </ul>
             <div class="project-tags">
               <span class="project-tag">Proxmox</span>
@@ -1260,10 +1275,11 @@
               <span class="project-tag">REST API</span>
               <span class="project-tag">Cloudflare</span>
             </div>
-            <h3 class="project-title">GPU-Backed Portfolio AI Assistant</h3>
+            <h3 class="project-title">Self-Hosted Portfolio AI Assistant</h3>
             <p class="project-description">
-              Static GitHub Pages portfolio connected to a self-hosted Qwen/Ollama backend through a
-              Cloudflare Tunnel proxy with CORS, rate limiting, prompt control, and no exposed bearer token.
+              This static GitHub Pages site talks to a self-hosted Ollama/Qwen model through a
+              Cloudflare Tunnel proxy. The proxy owns CORS, rate limiting, prompt policy, and output
+              caps, so no model host or token is ever exposed to the browser.
             </p>
             <a href="https://github.com/willcoded0/portfolio" class="project-link" target="_blank">
               View Portfolio Repo
@@ -1285,8 +1301,9 @@
             </div>
             <h3 class="project-title">Financial Analytics Dashboard</h3>
             <p class="project-description">
-              Local ETL pipeline for bank CSVs with auto-categorization, duplicate detection, budgets,
-              anomaly detection, recurring transaction analysis, and an Ollama-powered finance assistant.
+              Local Python/pandas ETL that ingests Capital One and Cash App CSV exports, auto-categorizes
+              transactions, flags duplicates and anomalies, tracks budgets, and renders a self-contained
+              HTML dashboard with an optional local-LLM finance assistant.
             </p>
             <a href="https://github.com/willcoded0/financial-dashboard" class="project-link" target="_blank">
               View Repository
@@ -1329,18 +1346,14 @@
               <span class="project-tag">DNS</span>
               <span class="project-tag">Ops</span>
             </div>
-            <h3 class="project-title">Minecraft Server + Live Dashboard</h3>
+            <h3 class="project-title">Game-Server Infrastructure & Live Dashboard</h3>
             <p class="project-description">
-              Public Minecraft infrastructure with Dynmap at map.batmap.win and a custom dashboard at
-              db.batmap.win/resume. The resume-safe dashboard wraps the live map with player status, browser-local chat
-              timestamps, a chat-free recruiter view, a playtime leaderboard, backups, and documented
-              mod/debug recovery runbooks.
+              Linux-hosted modded Minecraft (Cobblemon) server on Proxmox/Debian with a custom Python
+              status dashboard. Parses server logs for player status, join/leave events, and playtime,
+              embeds Dynmap, runs backups, and exposes a recruiter-safe view through Cloudflare Tunnel.
             </p>
             <a href="https://github.com/willcoded0/minecraft-dynmap-cloudflare-tunnel" class="project-link" target="_blank">
               View Repository
-            </a>
-            <a href="https://db.batmap.win/resume" class="project-link" target="_blank" style="margin-left: 1rem;">
-              Live Dashboard
             </a>
           </div>
         </div>
@@ -1491,8 +1504,8 @@
             <span class="skill-item">JavaScript</span>
             <span class="skill-item">Node.js</span>
             <span class="skill-item">SQL</span>
+            <span class="skill-item">Bash</span>
             <span class="skill-item">HTML/CSS</span>
-            <span class="skill-item">QML</span>
             <span class="skill-item">Git / GitHub</span>
             <span class="skill-item">REST APIs</span>
           </div>
@@ -1500,15 +1513,16 @@
 
         <div class="skill-category fade-in">
           <div class="skill-category-header">
-            <div class="skill-icon">🔧</div>
-            <h3 class="skill-category-title">Hardware</h3>
+            <div class="skill-icon">📊</div>
+            <h3 class="skill-category-title">Data & BI</h3>
           </div>
           <div class="skill-list">
-            <span class="skill-item">PC Building</span>
-            <span class="skill-item">Diagnostics</span>
-            <span class="skill-item">BIOS/UEFI</span>
-            <span class="skill-item">Thermal Management</span>
-            <span class="skill-item">Component Repair</span>
+            <span class="skill-item">Power BI</span>
+            <span class="skill-item">pandas</span>
+            <span class="skill-item">Plotly</span>
+            <span class="skill-item">ETL Pipelines</span>
+            <span class="skill-item">Data Cleaning</span>
+            <span class="skill-item">Reporting</span>
           </div>
         </div>
 
@@ -1552,24 +1566,35 @@
 
       <div class="experience-timeline">
         <div class="experience-item fade-in">
-          <span class="experience-date">Jul 2025 – Apr 2026</span>
-          <h3 class="experience-title">Fraud Analyst (FanDuel)</h3>
-          <p class="experience-company">Support Services Group · Waco, TX</p>
+          <span class="experience-date">2026 – Present</span>
+          <h3 class="experience-title">AI & Data Reporting (Part-Time)</h3>
+          <p class="experience-company">Waco Foundation · Waco, TX</p>
           <p class="experience-description">
-            Investigate and resolve AML, identity theft, and fraud cases to protect company and
-            customer assets. Analyze behavioral patterns and transaction anomalies to identify
-            security threats in a high-volume environment.
+            Support a community foundation with AI-assisted data reporting while attending Baylor.
+            Build Power BI dashboards and reports, organize and analyze operational data, and help
+            turn nonprofit information into clear views for decision-making.
           </p>
         </div>
 
         <div class="experience-item fade-in">
-          <span class="experience-date">2014 – Present</span>
-          <h3 class="experience-title">PC Hardware & Systems Engineering</h3>
-          <p class="experience-company">Self-Directed</p>
+          <span class="experience-date">Jul 2025 – Apr 2026</span>
+          <h3 class="experience-title">Fraud Analyst (FanDuel)</h3>
+          <p class="experience-company">Support Services Group · Waco, TX</p>
           <p class="experience-description">
-            10+ years building, troubleshooting, and repairing PC hardware. Experience with
-            CPU/GPU installations, motherboard replacements, BIOS configuration, and thermal
-            management across desktops, laptops, and small-form-factor systems.
+            Investigated identity theft, transaction and behavioral anomalies, and AML/compliance
+            cases to protect customer and company assets. Reviewed accounts in a high-volume
+            environment and escalated confirmed risk following established workflows.
+          </p>
+        </div>
+
+        <div class="experience-item fade-in">
+          <span class="experience-date">Self-Directed</span>
+          <h3 class="experience-title">Homelab & Systems Administration</h3>
+          <p class="experience-company">Personal Infrastructure</p>
+          <p class="experience-description">
+            Run a multi-service Proxmox environment with Linux VMs/LXC, networking, Cloudflare Zero
+            Trust, backups, and self-hosted AI. Years of hands-on PC building, hardware diagnostics,
+            and BIOS/UEFI work underpin the systems and troubleshooting side.
           </p>
         </div>
 
@@ -1578,8 +1603,8 @@
           <h3 class="experience-title">B.B.A. Management Information Systems</h3>
           <p class="experience-company">Baylor University · Waco, TX</p>
           <p class="experience-description">
-            GPA: 3.5 — Focusing on systems engineering, data analytics, and cybersecurity
-            applications in business environments.
+            Minor in Data Science. GPA ~3.5. Coursework across information security, business
+            intelligence/QBA, data management, systems, and analytics.
           </p>
         </div>
       </div>
@@ -1593,7 +1618,8 @@
       </div>
 
       <p class="contact-text fade-in">
-        Currently seeking Summer 2026 internship opportunities in systems engineering, security, and infrastructure.
+        Open to 2027 internships in cybersecurity, systems/infrastructure, IT, and business
+        intelligence. Based in Waco/Hewitt, TX and happy to talk.
       </p>
 
       <div class="contact-links fade-in">
@@ -1617,7 +1643,7 @@
   </main>
 
   <footer>
-    <p class="footer-text">Built by <span>William Hall</span> · 2026</p>
+    <p class="footer-text">Built by <span>William Hall</span> · <a href="resume.html" style="color: var(--accent-blue);">Resume</a> · 2026</p>
   </footer>
 
   <!-- Chat Widget -->
