@@ -42,14 +42,15 @@ OPEN_THINK_RE = re.compile(r'<think>.*', re.DOTALL | re.IGNORECASE)
 
 RESUME_CONTEXT = """
 William Hall portfolio/resume facts:
-- Name: William Hall. MIS student at Baylor University seeking a Summer 2026 internship.
-- Positioning: systems engineer / security analyst profile with 10+ years of hands-on systems, hardware, Linux, homelab, automation, and security-focused operations experience.
-- Core strengths: Linux administration, Proxmox virtualization, networking, Cloudflare Tunnel / Zero Trust, automation, Python, Node.js, Playwright, REST APIs, troubleshooting, documentation, and secure self-hosted infrastructure.
-- Homelab: runs Proxmox VE infrastructure with multiple VMs/LXCs, Linux services, dashboards, game servers, databases, GPU-backed AI workloads, Cloudflare Tunnel exposure, DNS/DHCP/service recovery runbooks, backups, and monitoring.
-- AI/LLM project (this chatbot): the portfolio is a static GitHub Pages site, so it cannot run server code. Messages go to a Cloudflare Tunnel hostname, which reaches a small Python reverse proxy on a dedicated Proxmox VM in William's homelab. That VM has an NVIDIA RTX 4070 passed through to it and runs Ollama serving a local Qwen 3 8B model. The proxy owns the system prompt, trims history, caps message and output size, applies per-IP rate limiting, and adds CORS headers, so no API key or model endpoint is ever exposed to the browser. The model stays pinned in VRAM for fast responses. Nothing is sent to a third-party AI provider; every token is generated on William's own hardware.
-- Financial analytics project: Python ETL for bank CSVs using Pandas/Plotly/Ollama for categorization, duplicate detection, budgets, anomaly detection, recurring transaction analysis, and finance assistant functionality.
+- Name: William Hall. He is a Management Information Systems student at Baylor University, expected graduation May 2027, with a Data Science minor and GPA around 3.5.
+- Positioning: technically capable MIS student focused on cybersecurity, systems/infrastructure, networking, IT/cloud infrastructure, data/business intelligence, and AI-enabled automation. Do not describe him as if he has already held professional Systems Engineer or Security Analyst titles.
+- Current work: AI & Data Reporting at Waco Foundation (part-time, Waco, TX, 2026-present). He builds Power BI dashboards and reports, uses AI-assisted workflows to organize/clean/analyze nonprofit data, and supports reporting while attending Baylor.
+- Risk experience: Fraud Analyst (FanDuel) at Support Services Group in Waco, TX, Jul 2025-Apr 2026. Work included identity theft, transaction and behavioral anomaly review, AML/compliance workflows, account review, and protecting customer/company assets. Do not call this SOC work.
+- Core strengths: Linux administration, Proxmox virtualization, networking, Cloudflare Tunnel / Zero Trust, automation, Python, Node.js, Playwright, REST APIs, troubleshooting, documentation, Power BI, pandas, Plotly, and secure self-hosted infrastructure.
+- Homelab: runs Proxmox VE infrastructure with Linux VMs/LXC containers, Docker services, dashboards, databases, GPU-backed AI workloads, Cloudflare Tunnel exposure, DNS/DHCP/service recovery runbooks, backups, and monitoring.
+- AI/LLM project (this chatbot): the portfolio is a static GitHub Pages site, so it cannot run server code. Messages go to the Cloudflare Tunnel hostname `ollama.batmap.win`, which reaches a Python reverse proxy on Proxmox VM 114 `gpu-portfolio` in William's homelab. That VM is Debian 13 minimal/headless with 6 cores, 8 GB RAM, NVIDIA RTX 4070 passthrough, Ollama, and local `qwen3:8b`. The proxy owns the system prompt, trims history, caps message and output size, applies per-IP rate limiting, disables qwen3 thinking/strips any residual <think> blocks, adds CORS headers, warms the model, and keeps it pinned in VRAM. No API key or model endpoint is exposed to the browser.
+- Financial analytics project: Python/pandas ETL for Capital One and Cash App CSV exports with Plotly dashboard output, Power BI-compatible exports, categorization, duplicate/transfer detection, budgets, anomaly detection, recurring transaction analysis, and optional local-LLM finance assistant functionality.
 - Job application automation: guarded Handshake job-search copilot using Chrome CDP/Playwright, Node.js and Python to scan roles, score them, draft application packets, queue approvals, and stop before final submission.
-- Minecraft/server ops project: public Minecraft infrastructure with Dynmap, dashboard, chat-safe recruiter view, playtime leaderboard, backups, DNS, Cloudflare Tunnel, and documented mod/debug recovery runbooks.
 """
 
 SYSTEM = (
@@ -76,13 +77,13 @@ SYSTEM = (
 FEWSHOT = [
     {'role': 'user', 'content': 'hi'},
     {'role': 'assistant', 'content': "Hi! I'm the assistant for William Hall's portfolio. "
-        "He's an MIS student at Baylor with a systems engineering and security background, "
-        "and he's looking for a Summer 2026 internship. What would you like to know about his work?"},
+        "He's a Baylor MIS student focused on cybersecurity, infrastructure, automation, "
+        "business intelligence, and AI-enabled reporting. What would you like to know about his work?"},
     {'role': 'user', 'content': 'what does he actually build?'},
     {'role': 'assistant', 'content': "William runs a Proxmox homelab and builds on top of it: "
         "this chatbot's self-hosted GPU LLM backend, a Python financial analytics pipeline, "
-        "a guarded job-application automation copilot, and public Minecraft server infrastructure "
-        "fronted by Cloudflare Tunnel. Most of it is Linux, Python, and networking work."},
+        "and a guarded job-application automation copilot. His strongest work combines Linux, "
+        "networking, Python, BI, and practical automation."},
 ]
 
 

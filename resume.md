@@ -48,9 +48,9 @@ Waco, TX · Minor in Data Science · GPA ~3.5
 - Connected a static GitHub Pages site to a self-hosted Ollama/Qwen model through a Cloudflare Tunnel proxy that owns CORS, rate limiting, prompt policy, and output caps, so the model host and token are never exposed to the browser.
 - *Tech: JavaScript, REST API, Cloudflare Tunnel, Ollama/Qwen, GitHub Pages*
 
-**Spanning Wallpaper Plugin** — github.com/willcoded0/spanning-wallpaper
-- Built a Quickshell/Noctalia plugin that treats multiple monitors as one canvas and crops the correct slice per display, with cached thumbnails, IPC controls, auto-rotation, and optional AI upscaling.
-- *Tech: QML, Quickshell, ImageMagick, Real-ESRGAN*
+**Handshake Job Application Copilot** — Private Infrastructure
+- Built a guarded job-search automation system that scans Handshake through Chrome DevTools/Playwright, scores roles, drafts application packets, and stops before final submission.
+- *Tech: Node.js, Python, Playwright, Chrome CDP, automation safety gates*
 
 ## Technical Skills
 
@@ -73,4 +73,4 @@ chromium --headless --no-sandbox --no-pdf-header-footer \
 
 Notes:
 - `resume.html` is the print/PDF source; this Markdown is the human-editable master.
-- One-page version drops the Spanning Wallpaper project and the optional Walmart role. Add them back for a longer "master" resume.
+- Optional older work like Walmart can be added back for a longer master resume if needed.
