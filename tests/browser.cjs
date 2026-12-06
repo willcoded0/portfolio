@@ -6,6 +6,9 @@ const path = require("node:path");
 const base = process.env.PORTFOLIO_TEST_URL || "http://127.0.0.1:8768";
 const artifacts = process.env.JCODE_SCRATCH_DIR || path.resolve("artifacts");
 fs.mkdirSync(artifacts, { recursive: true });
+const projects = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "../content/projects.json"), "utf8"),
+).filter((project) => project.published);
 (async () => {
   const browser = await chromium.launch({
     executablePath:
@@ -27,8 +30,7 @@ fs.mkdirSync(artifacts, { recursive: true });
     "/skills/",
     "/resume/",
     "/contact/",
-    "/projects/portfolio-assistant/",
-    "/projects/texas-alpr/",
+    ...projects.map((project) => `/projects/${project.slug}/`),
   ];
   for (const path of paths) {
     const r = await page.goto(base + path);
@@ -81,7 +83,15 @@ fs.mkdirSync(artifacts, { recursive: true });
     .click();
   assert.equal(await page.locator(".project-card:visible").count(), 2);
   await page.getByRole("button", { name: "All work", exact: true }).click();
-  assert.equal(await page.locator(".project-card:visible").count(), 7);
+  assert.equal(
+    await page.locator(".project-card:visible").count(),
+    projects.length,
+  );
+  await page
+    .getByRole("button", { name: "Research & strategy", exact: true })
+    .click();
+  assert.equal(await page.locator(".project-card:visible").count(), 1);
+  await page.getByRole("button", { name: "All work", exact: true }).click();
   await page.getByRole("button", { name: "Ask my AI assistant" }).click();
   assert.equal(
     await page
@@ -162,7 +172,7 @@ fs.mkdirSync(artifacts, { recursive: true });
   await noJS.close();
   assert.deepEqual(errors, []);
   console.log(
-    "PASS: 8 routes, axe accessibility, 32 responsive checks, filters, mobile navigation, assistant failure recovery, Escape, reduced motion and no-JavaScript navigation.",
+    `PASS: ${paths.length} routes, axe accessibility, ${paths.length * 4} responsive checks, filters, mobile navigation, assistant failure recovery, Escape, reduced motion and no-JavaScript navigation.`,
   );
   await browser.close();
 })().catch((e) => {

@@ -25,6 +25,9 @@ class PortfolioTests(TestCase):
     @classmethod
     def setUpTestData(cls):
         call_command("seed_projects", verbosity=0)
+        rows = json.loads((settings.ROOT_DIR / "content/projects.json").read_text())
+        cls.expected_total = len(rows)
+        cls.expected_public = sum(row["published"] for row in rows)
 
     def test_public_routes(self):
         for path in ["/", "/about/", "/projects/", "/skills/", "/resume/", "/contact/"]:
@@ -42,7 +45,9 @@ class PortfolioTests(TestCase):
             self.assertEqual(
                 self.client.get(f"/projects/{project.slug}/").status_code, 404
             )
-        self.assertEqual(len(self.client.get("/projects/").context["projects"]), 7)
+        self.assertEqual(
+            len(self.client.get("/projects/").context["projects"]), self.expected_public
+        )
 
     def test_admin_requires_login(self):
         response = self.client.get("/admin/")
@@ -56,7 +61,7 @@ class PortfolioTests(TestCase):
         call_command("seed_projects", verbosity=0)
         project.refresh_from_db()
         self.assertEqual(project.title, "An admin edit")
-        self.assertEqual(Project.objects.count(), 13)
+        self.assertEqual(Project.objects.count(), self.expected_total)
 
     def test_pdf(self):
         response = self.client.get("/William_Hall_Resume.pdf")
@@ -79,7 +84,7 @@ class PortfolioTests(TestCase):
             call_command("export_static", output=directory, verbosity=0)
             root = Path(directory)
             pages = list(root.rglob("*.html"))
-            self.assertEqual(len(pages), 13)
+            self.assertEqual(len(pages), 6 + self.expected_public)
             for project in Project.objects.filter(published=False):
                 self.assertFalse((root / "projects" / project.slug).exists())
             for page in pages:

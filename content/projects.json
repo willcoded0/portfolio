@@ -23,7 +23,7 @@
     "github_url": "https://github.com/willcoded0/portfolio",
     "demo_url": "",
     "course": "",
-    "featured": true,
+    "featured": false,
     "published": true,
     "image": "assistant.svg",
     "status": "Documented",
@@ -211,6 +211,68 @@
     "sort_order": 6
   },
   {
+    "slug": "handyman-workflow",
+    "title": "One request. Four AI specialists.",
+    "summary": "An n8n midterm project that turns a handyman request into structured intake, an estimate, appointment options and a customer email.",
+    "category": "AI & automation",
+    "tools": [
+      "n8n",
+      "Structured JSON",
+      "Gemini / Ollama",
+      "Gmail"
+    ],
+    "problem": "A service request arrives as free-form text, but producing a consistent estimate and a useful scheduling response requires multiple distinct decisions.",
+    "features": [
+      "Form-based customer intake with constrained service and urgency fields",
+      "Separate intake, pricing, scheduling and communications stages",
+      "Structured output parsers between model-driven steps",
+      "Explicit current-date input for appointment suggestions",
+      "Email composition from prior stages without changing estimates or times"
+    ],
+    "contribution": "Designed the four-stage workflow, its prompt roles, structured output fields and pricing rules. Connected the final communication to Gmail and documented the workflow for the MIS 4357 midterm demonstration.",
+    "challenge": "Later agents lost access to earlier details because each node naturally received only the previous output. Referencing earlier nodes by name restored the needed context. Structured parsers addressed unstructured responses, and passing the current date helped prevent appointments being proposed in the past.",
+    "lessons": "Clear role boundaries and explicit data contracts matter more than simply chaining model calls together. Tracing where each value came from made the workflow explainable and helped resolve the context-loss problem.",
+    "image": "handyman.svg",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 Multi-agent midterm",
+    "status": "Course project",
+    "published": true,
+    "featured": true,
+    "sort_order": 7
+  },
+  {
+    "slug": "ai-entertainment-research",
+    "title": "AI beyond the demo.",
+    "summary": "A team research draft exploring business value, creative control and risk across sports, film and music.",
+    "category": "Research & strategy",
+    "tools": [
+      "Research synthesis",
+      "Case analysis",
+      "AI ethics",
+      "Presentation"
+    ],
+    "problem": "AI applications can sound impressive without explaining who benefits, what changes in a workflow or which risks remain. Entertainment provides a way to compare those questions across several business models.",
+    "features": [
+      "Comparison of AI use cases across sports, film and music",
+      "Discussion of predictive, generative and recommendation approaches",
+      "A voice-synthesis case study evaluated through consent and creative control",
+      "Consideration of accuracy, employment, copyright and audience trust",
+      "Research draft and supporting presentation work"
+    ],
+    "contribution": "Contributed as a member of the MIS 4357 research team. This portfolio entry summarizes the existing team draft without claiming sole authorship or assigning unverified individual sections.",
+    "challenge": "The draft needs to distinguish documented business use cases from speculation and keep its supporting references complete. The current manuscript is a draft, not a claim that every source has been independently verified or that the final paper has been submitted.",
+    "lessons": "The central argument of the draft is that business value and responsible use must be considered together. A technically impressive application still needs clear human control, appropriate consent and an honest account of its limitations.",
+    "image": "research.svg",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI in your field research",
+    "status": "Research draft",
+    "published": true,
+    "featured": false,
+    "sort_order": 8
+  },
+  {
     "slug": "course-chatbot",
     "title": "Chatbot Project",
     "summary": "Course project case study awaiting the original submission and author review.",
@@ -231,7 +293,7 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 7
+    "sort_order": 9
   },
   {
     "slug": "n8n-agent",
@@ -254,7 +316,7 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 8
+    "sort_order": 10
   },
   {
     "slug": "langchain-agent",
@@ -277,7 +339,7 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 9
+    "sort_order": 11
   },
   {
     "slug": "ai-studio-media",
@@ -299,7 +361,7 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 10
+    "sort_order": 12
   },
   {
     "slug": "machine-learning",
@@ -322,7 +384,7 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 11
+    "sort_order": 13
   },
   {
     "slug": "campus-skillswap",
@@ -345,6 +407,6 @@
     "published": false,
     "image": "",
     "status": "Needs project details",
-    "sort_order": 12
+    "sort_order": 14
   }
 ]
