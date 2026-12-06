@@ -4,38 +4,44 @@ from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-
     initial = True
 
-    dependencies = [
-    ]
+    dependencies = []
 
     operations = [
         migrations.CreateModel(
-            name='Project',
+            name="Project",
             fields=[
-                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
-                ('slug', models.SlugField(unique=True)),
-                ('title', models.CharField(max_length=160)),
-                ('summary', models.TextField()),
-                ('category', models.CharField(max_length=80)),
-                ('tools', models.JSONField(default=list)),
-                ('problem', models.TextField(blank=True)),
-                ('features', models.JSONField(default=list)),
-                ('contribution', models.TextField(blank=True)),
-                ('challenge', models.TextField(blank=True)),
-                ('lessons', models.TextField(blank=True)),
-                ('image', models.CharField(blank=True, max_length=240)),
-                ('github_url', models.URLField(blank=True)),
-                ('demo_url', models.URLField(blank=True)),
-                ('course', models.CharField(blank=True, max_length=160)),
-                ('status', models.CharField(default='Documented', max_length=80)),
-                ('published', models.BooleanField(default=False)),
-                ('featured', models.BooleanField(default=False)),
-                ('sort_order', models.PositiveIntegerField(default=0)),
+                (
+                    "id",
+                    models.BigAutoField(
+                        auto_created=True,
+                        primary_key=True,
+                        serialize=False,
+                        verbose_name="ID",
+                    ),
+                ),
+                ("slug", models.SlugField(unique=True)),
+                ("title", models.CharField(max_length=160)),
+                ("summary", models.TextField()),
+                ("category", models.CharField(max_length=80)),
+                ("tools", models.JSONField(default=list)),
+                ("problem", models.TextField(blank=True)),
+                ("features", models.JSONField(default=list)),
+                ("contribution", models.TextField(blank=True)),
+                ("challenge", models.TextField(blank=True)),
+                ("lessons", models.TextField(blank=True)),
+                ("image", models.CharField(blank=True, max_length=240)),
+                ("github_url", models.URLField(blank=True)),
+                ("demo_url", models.URLField(blank=True)),
+                ("course", models.CharField(blank=True, max_length=160)),
+                ("status", models.CharField(default="Documented", max_length=80)),
+                ("published", models.BooleanField(default=False)),
+                ("featured", models.BooleanField(default=False)),
+                ("sort_order", models.PositiveIntegerField(default=0)),
             ],
             options={
-                'ordering': ['sort_order', 'title'],
+                "ordering": ["sort_order", "title"],
             },
         ),
     ]

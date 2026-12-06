@@ -1,4 +1,6 @@
 from django.db import models
+
+
 class Project(models.Model):
     slug = models.SlugField(unique=True)
     title = models.CharField(max_length=160)
@@ -14,11 +16,13 @@ class Project(models.Model):
     github_url = models.URLField(blank=True)
     demo_url = models.URLField(blank=True)
     course = models.CharField(max_length=160, blank=True)
-    status = models.CharField(max_length=80, default='Documented')
+    status = models.CharField(max_length=80, default="Documented")
     published = models.BooleanField(default=False)
     featured = models.BooleanField(default=False)
     sort_order = models.PositiveIntegerField(default=0)
+
     class Meta:
-        ordering = ['sort_order', 'title']
+        ordering = ["sort_order", "title"]
+
     def __str__(self):
         return self.title

@@ -36,6 +36,8 @@ Assets belong in `assets/`, and `Project.image` is a path relative to that folde
 
 The supplied `render.yaml` defines a Python web service with Gunicorn, WhiteNoise and a persistent SQLite disk. **The starter service and disk are paid resources. Review pricing before creating this Blueprint. No paid service has been provisioned by this change.**
 
+`.python-version` selects Python 3.13 and lets Render use the latest corresponding patch release, rather than pinning an outdated interpreter patch.
+
 1. Sign into Render and create a Blueprint from this repository. Review and approve the service cost yourself.
 2. Render generates `DJANGO_SECRET_KEY`, sets production mode and mounts `/var/data` for the database. The application accepts the `RENDER_EXTERNAL_HOSTNAME` automatically.
 3. The build installs dependencies and collects static assets. Startup migrates the database and creates missing project records. Gunicorn serves Django, and WhiteNoise serves public assets.
