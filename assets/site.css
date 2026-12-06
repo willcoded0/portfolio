@@ -1,4 +1,26 @@
 @import url("fonts.css");
+html:not(.js) .chat-toggle {
+  display: none;
+}
+@media (max-width: 560px) {
+  html:not(.js) .menu-toggle {
+    display: none;
+  }
+  html:not(.js) .nav {
+    height: auto;
+    min-height: 76px;
+    flex-wrap: wrap;
+    padding: 16px 0;
+  }
+  html:not(.js) .nav-links {
+    display: flex;
+    position: static;
+    flex-wrap: wrap;
+    flex-direction: row;
+    border: 0;
+    padding: 0;
+  }
+}
 :root {
   --paper: #f5f3eb;
   --ink: #20251e;
