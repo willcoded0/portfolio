@@ -1,0 +1,13 @@
+{
+  "name": "william-hall-portfolio",
+  "private": true,
+  "scripts": {
+    "test:browser": "node tests/browser.cjs",
+    "format:css": "prettier --write assets/site.css assets/fonts.css"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "playwright": "^1.57.0",
+    "prettier": "^3.7.0"
+  }
+}
