@@ -54,6 +54,19 @@ class PortfolioTests(TestCase):
         self.assertEqual(response.status_code, 302)
         self.assertIn("/admin/login/", response.url)
 
+    def test_recovered_coursework_evidence(self):
+        for slug in ["course-chatbot", "n8n-agent", "langchain-agent", "machine-learning"]:
+            with self.subTest(slug=slug):
+                project = Project.objects.get(slug=slug)
+                self.assertTrue(project.published)
+                self.assertTrue((settings.ROOT_DIR / "assets" / project.image).is_file())
+        for slug in ["ai-studio-media", "campus-skillswap"]:
+            self.assertFalse(Project.objects.get(slug=slug).published)
+        response = self.client.get("/projects/machine-learning/")
+        self.assertContains(response, "425 of 500 correct (85%)")
+        self.assertContains(response, "Not the earlier 84.2% chart or a new model run")
+        self.assertNotContains(response, "CONCEPT ILLUSTRATION")
+
     def test_seed_preserves_admin_edits(self):
         project = Project.objects.first()
         project.title = "An admin edit"

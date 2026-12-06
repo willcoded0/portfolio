@@ -81,7 +81,10 @@ const projects = JSON.parse(
   await page
     .getByRole("button", { name: "Data & analytics", exact: true })
     .click();
-  assert.equal(await page.locator(".project-card:visible").count(), 2);
+  assert.equal(
+    await page.locator(".project-card:visible").count(),
+    projects.filter((p) => p.category === "Data & analytics").length,
+  );
   await page.getByRole("button", { name: "All work", exact: true }).click();
   assert.equal(
     await page.locator(".project-card:visible").count(),
@@ -90,7 +93,10 @@ const projects = JSON.parse(
   await page
     .getByRole("button", { name: "Research & strategy", exact: true })
     .click();
-  assert.equal(await page.locator(".project-card:visible").count(), 1);
+  assert.equal(
+    await page.locator(".project-card:visible").count(),
+    projects.filter((p) => p.category === "Research & strategy").length,
+  );
   await page.getByRole("button", { name: "All work", exact: true }).click();
   await page.getByRole("button", { name: "Ask my AI assistant" }).click();
   assert.equal(

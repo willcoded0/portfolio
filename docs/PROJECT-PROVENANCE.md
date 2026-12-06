@@ -14,6 +14,17 @@ This portfolio uses the existing resume and portfolio, public repository documen
 | Handyman midterm | Existing MIS 4357 recording guide and node-type-only workflow inspection | Guide supports the contribution, context-loss challenge, structured parser decisions and current-date fix. Notes describe a Gemini configuration, while a later backup uses local Ollama nodes. The case study identifies both without claiming they run simultaneously. No messages or workflows were executed during documentation. |
 | Entertainment research | Existing AI-entertainment team research manuscript | Clearly a draft and team contribution. The entry summarizes scope and central argument rather than reproducing unverified current-event claims or assigning unknown individual authorship. |
 
-The course chatbot, n8n job-search agent, LangChain agent, Google AI Studio media, scikit-learn model and Campus SkillSwap remain unpublished records until their own artifacts and reflections can be verified. Train/test CSVs alone do not establish a trained model, held-out accuracy or a completed submission. Using a LangChain-backed n8n node does not establish completion of the separate LangChain assignment.
+## Laptop coursework recovery, December 6, 2026
 
-All non-map project graphics are explicitly labeled as concept illustrations. GitHub Pages is the static companion, while the Django source supplies the assignment's ORM, views, templates and authenticated administration. Render deployment still requires account access and explicit approval of any paid resources.
+The user authorized read-only SSH inspection of the laptop. Four additional course entries are now backed by their own artifacts:
+
+| Entry | Recovered evidence | Publication boundary |
+| --- | --- | --- |
+| R Study Buddy | Named submission write-up and knowledge/configuration text exports in Course_Intro_export | Tests are self-reported in the submission, not independently rerun. The architecture is a concept visual, not a screenshot. |
+| n8n job search | Job Search Agent workflow backup, inspected node types, connections, parser schema and JavaScript | No raw export, credentials, private sheet identifiers or live writes. Later lab-handout reply branches are not attributed to the saved snapshot. |
+| LangChain agent | houston-job-agent README and Python implementation | Actual intake/search handoff, retries and ID validation described. No model or API calls, credential-file access or spreadsheet writes. No independent runtime reliability claim. |
+| Game-rating ML | Two KNN scripts, saved predictions and earlier confusion-matrix image | Saved CSV has 425/500 correct (85%). Earlier chart has 421/500 (84.2%). Public SVG aggregates the later CSV; it is not the earlier chart or a fresh model run. The producing script variant is not conclusively identified. Individual records and datasets are not uploaded. |
+
+Google AI Studio media and Campus SkillSwap remain unpublished. They were not located by the targeted laptop artifact search. Personal reflections and screenshots should still be reviewed by William for the course presentation. Engineering explanations are not invented first-person memories.
+
+Architecture graphics are explicitly labeled as concept illustrations. The ML chart is labeled as a reconstruction from actual saved prediction data, and the Texas map retains its actual-project attribution. GitHub Pages is the static companion, while the Django source supplies the assignment's ORM, views, templates and authenticated administration. Render deployment still requires account access and explicit approval of any paid resources.

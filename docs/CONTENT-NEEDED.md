@@ -1,21 +1,28 @@
 # Coursework still needed for the AI final
 
-The assignment requires all six course projects. These records exist as private drafts in Django admin, not invented public case studies:
+## Two required projects still missing
 
-- Chatbot: actual course submission, screenshot, repo/demo, your role and biggest challenge. The existing portfolio assistant is documented separately, not assumed to be the same assignment.
-- n8n job search agent: sanitized workflow screenshot/export, features, role, challenge, lesson. Never include credentials or private job applications.
-- LangChain agent: source or demo, goal, tools, screenshot, role, challenge, lesson.
-- Google AI Studio media: output or share link, prompt/workflow, screenshot, role, challenge, lesson.
-- scikit-learn: notebook/source, target variable, models and held-out metrics, chart, role, challenge, lesson. Game-rating train/test CSVs were located, but do not prove a completed model or its performance.
-- Campus SkillSwap: repository or files, screenshots, implemented functionality, role, challenge, lesson.
+These records remain unpublished private drafts rather than invented case studies:
 
-Also review the engineering notes in existing case studies and replace them with your personal biggest challenge and lesson for the interview. Add any other school projects and a current resume if the existing one needs updates.
+- **Google AI Studio media:** original generated output or share link, prompt/workflow, screenshot, your role, challenge and lesson.
+- **Campus SkillSwap:** repository or source files, actual screenshots, implemented features, your role, challenge and lesson. Learning Log and Rally are separate applications and are not substituted for this assignment.
 
-## Additional coursework recovered from existing artifacts
+A targeted read-only laptop search did not locate these artifacts. The earlier Canvas session check returned HTTP 401. Provide originals or authenticated access if they are stored elsewhere. No login was bypassed.
 
-- **MIS 4357 multi-agent handyman midterm:** the existing recording guide documents the four agent roles, structured fields, implementation decisions and actual troubleshooting. A sanitized case study is now published. Private email addresses, credentials, internal URLs and the executable workflow export are not published. This is not silently substituted for the different **n8n job search agent** listed above.
-- **AI in entertainment research:** the existing team manuscript supports a case study covering sports, film, music and responsible use. It is explicitly labeled a **team research draft**, not a completed solo project. No teammate names or original manuscript are uploaded, and the portfolio does not claim the draft's references have all been independently verified.
+## Four required projects recovered from the laptop
 
-The remaining six course-specific submissions were not found in the available project directories, repositories or school vaults. The existing Canvas browser bridge was unavailable, and a non-disruptive read-only session snapshot returned HTTP 401. No credentials were exposed, no login was bypassed and no workflow/email was executed. Additional authenticated Canvas access or the original project artifacts is needed before those case studies can be completed honestly.
+- **Course chatbot:** R Study Buddy submission write-up and supporting knowledge/configuration exports. The submission's example tests are clearly identified as self-reported, not newly verified live conversations.
+- **n8n job search:** actual saved workflow topology, output parser and JavaScript transformation. A sanitized diagram is published, not private connected-account settings or the executable export.
+- **LangChain agent:** actual Python source for separate intake/search agents, Adzuna tools and duplicate-aware spreadsheet saving. No live tools were executed.
+- **scikit-learn game ratings:** actual KNN scripts, saved prediction CSV and diagnostic image. The saved CSV yields 425/500 correct (85%). An earlier chart yields 421/500 (84.2%); the public chart is explicitly reconstructed from the CSV. These are not conflated into a single run.
 
-Django + Render deployment is required by the assignment. GitHub Pages cannot run Python or Django, so the Pages version is a static companion. See django_site/README.md. Do not submit Pages alone as a completed Django deployment.
+Review engineering notes with your own personal reflections and replace concept diagrams with real sanitized screenshots where appropriate. The recovered evidence supports implementations and recorded results, not a blanket claim that every assignment requirement or deployment is complete.
+
+## Other coursework already documented
+
+- **MIS 4357 multi-agent handyman midterm:** four-agent architecture and recording-guide troubleshooting. Separate from the n8n job-search assignment.
+- **AI entertainment research:** explicitly labeled team research draft, without private teammate information or unverified completion claims.
+
+## Required deployment
+
+Django + Render deployment is required by the assignment. GitHub Pages cannot run Python or Django, so Pages is a static companion. See django_site/README.md. Render is not provisioned without account access and approval for paid resources. Do not submit Pages alone as a completed Django deployment.

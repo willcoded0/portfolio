@@ -16,4 +16,4 @@ A project-first portfolio for systems, data and applied AI. Warm-paper editorial
 
 Only evidence-backed projects are published. Missing coursework stays unpublished until original artifacts and personal reflections are provided. Architecture illustrations are labeled as concepts, not screenshots. No grades, private workflow exports, credentials or classmates’ information are included.
 
-GitHub Pages cannot run Django. For the AI final, deploy the Django application to Render and finish the six required course case studies before submitting.
+GitHub Pages cannot run Django. For the AI final, deploy the Django application to Render and finish the two missing course case studies (Google AI Studio media and Campus SkillSwap), review the four recovered course entries before submitting.
