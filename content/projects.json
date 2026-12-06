@@ -1,0 +1,350 @@
+[
+  {
+    "slug": "portfolio-assistant",
+    "title": "A portfolio that answers back.",
+    "summary": "A static website connected to a self-hosted AI assistant, without exposing the model server to the browser.",
+    "category": "AI & automation",
+    "tools": [
+      "JavaScript",
+      "Ollama / Qwen",
+      "Python",
+      "Cloudflare Tunnel"
+    ],
+    "problem": "A project list gives visitors the facts. An assistant gives them a way to ask follow-up questions about the work and the person behind it.",
+    "features": [
+      "Self-hosted language model",
+      "Server-side prompt policy and output limits",
+      "Rate-limited API proxy",
+      "Conversational portfolio interface"
+    ],
+    "contribution": "Built the frontend integration and connected the portfolio to a self-hosted Ollama model through a controlled proxy.",
+    "challenge": "The proxy is a key trust boundary: browser requests must not expose backend credentials or grant unrestricted access to the model.",
+    "lessons": "This project connects frontend development, API design and local inference. A useful assistant also needs clear scope and a graceful offline state.",
+    "github_url": "https://github.com/willcoded0/portfolio",
+    "demo_url": "",
+    "course": "",
+    "featured": true,
+    "published": true,
+    "image": "assistant.svg",
+    "status": "Documented",
+    "sort_order": 0
+  },
+  {
+    "slug": "texas-alpr",
+    "title": "Mapping the surveillance footprint.",
+    "summary": "A business intelligence investigation of 17,231 mapped license plate reader cameras across Texas.",
+    "category": "Data & analytics",
+    "tools": [
+      "R",
+      "ggplot2",
+      "OpenStreetMap",
+      "Census data"
+    ],
+    "problem": "Raw camera counts do not explain whether surveillance is concentrated in particular counties or simply follows population.",
+    "features": [
+      "Camera and county-level datasets",
+      "Population-normalized comparisons",
+      "Manufacturer concentration analysis",
+      "Texas and Waco visualizations"
+    ],
+    "contribution": "Prepared a documented BI dataset and visual analyses comparing camera locations, manufacturers and county demographics.",
+    "challenge": "OpenStreetMap is a volunteer-mapped sample, not a complete census of deployed cameras. Geographic comparisons must communicate that coverage limitation.",
+    "lessons": "Normalizing by population and land area changes the question. Provenance and limitations belong next to the findings, not hidden behind them.",
+    "github_url": "https://github.com/willcoded0/texas-alpr-project",
+    "demo_url": "",
+    "course": "QBA 4344 \u00b7 Business Intelligence",
+    "featured": true,
+    "published": true,
+    "image": "texas-map.png",
+    "status": "Documented",
+    "sort_order": 1
+  },
+  {
+    "slug": "learning-log",
+    "title": "A place for what you learn.",
+    "summary": "A Django learning journal with private topics, editable entries and account-based access.",
+    "category": "Web applications",
+    "tools": [
+      "Python",
+      "Django",
+      "SQLite",
+      "Bootstrap"
+    ],
+    "problem": "Learning notes need structure and privacy: each user should be able to organize their own topics without accessing anyone else\u2019s entries.",
+    "features": [
+      "Account registration and sign-in",
+      "Create topics and journal entries",
+      "Edit existing entries",
+      "Ownership checks and Django admin"
+    ],
+    "contribution": "Built a Django journal with Topic and Entry models, authenticated views and per-user ownership checks.",
+    "challenge": "Authentication alone is not enough. Each view that reads or edits a topic also needs to check who owns it.",
+    "lessons": "Django models, views and templates work together, while authorization must be enforced at the point where data is accessed.",
+    "github_url": "https://github.com/willcoded0/learning_log",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 Django Project I",
+    "featured": true,
+    "published": true,
+    "image": "learning-log.svg",
+    "status": "Documented",
+    "sort_order": 2
+  },
+  {
+    "slug": "rally",
+    "title": "Less organizing. More playing.",
+    "summary": "A Django-powered pickleball league manager with mobile player flows and a desktop organizer workspace.",
+    "category": "Web applications",
+    "tools": [
+      "Django",
+      "Python",
+      "SQLite",
+      "JavaScript"
+    ],
+    "problem": "Running a league involves scheduling, standings and organizer controls, while players need a simpler interface focused on their matches.",
+    "features": [
+      "Scheduling, standings and playoffs",
+      "Role-separated organizer and player interfaces",
+      "Mobile-first and desktop workspaces",
+      "Documented deployment and browser tests"
+    ],
+    "contribution": "Developed a full-stack league manager with a Django backend, a framework-free frontend and documented operations.",
+    "challenge": "Organizer privileges must remain separate from player access, regardless of screen size. Scheduling changes also need safe persistence and confirmation.",
+    "lessons": "Responsive design and authorization solve different problems. A larger viewport should change the layout, never the permissions.",
+    "github_url": "https://github.com/willcoded0/rally",
+    "demo_url": "https://willcoded0.github.io/rally/",
+    "course": "",
+    "featured": false,
+    "published": true,
+    "image": "rally.svg",
+    "status": "Documented",
+    "sort_order": 3
+  },
+  {
+    "slug": "financial-dashboard",
+    "title": "Your transactions, made legible.",
+    "summary": "A local-first analytics pipeline that turns bank exports into a useful financial dashboard.",
+    "category": "Data & analytics",
+    "tools": [
+      "Python",
+      "pandas",
+      "Plotly",
+      "Ollama"
+    ],
+    "problem": "Bank exports use different formats and mix spending, transfers and duplicates, making it hard to understand the underlying pattern.",
+    "features": [
+      "Normalized transaction model",
+      "Keyword categorization and transfer detection",
+      "Budgets and recurring-charge analysis",
+      "Optional local-LLM assistant"
+    ],
+    "contribution": "Built CSV ingestion and normalization, analysis workflows and a self-contained dashboard with optional local AI assistance.",
+    "challenge": "Transfer and duplicate handling matter: a dashboard can look convincing while counting the same movement of money twice.",
+    "lessons": "A dependable visualization starts with a well-defined transaction model and a pipeline that keeps sensitive data local.",
+    "github_url": "https://github.com/willcoded0/financial-dashboard",
+    "demo_url": "",
+    "course": "",
+    "featured": false,
+    "published": true,
+    "image": "finance.svg",
+    "status": "Documented",
+    "sort_order": 4
+  },
+  {
+    "slug": "homelab",
+    "title": "The lab behind the projects.",
+    "summary": "A Proxmox environment for running Linux services, databases and accelerated local AI.",
+    "category": "Infrastructure",
+    "tools": [
+      "Proxmox VE",
+      "Linux",
+      "Docker",
+      "Cloudflare",
+      "Bash"
+    ],
+    "problem": "Building useful applications also means understanding where they run, how access is controlled and how to recover when a service fails.",
+    "features": [
+      "Linux virtual machines and LXC containers",
+      "GPU passthrough for local inference",
+      "DNS and secure remote service access",
+      "Backups and recovery runbooks"
+    ],
+    "contribution": "Built and operate a self-hosted environment supporting dashboards, databases and AI services.",
+    "challenge": "A working service is only one part of operations. Isolation, backups, documented dependencies and recovery paths need attention too.",
+    "lessons": "Infrastructure is most valuable when it makes experimentation repeatable and recovery understandable.",
+    "github_url": "https://github.com/willcoded0/homelab-infra-proxmox",
+    "demo_url": "",
+    "course": "",
+    "featured": false,
+    "published": true,
+    "image": "homelab.svg",
+    "status": "Documented",
+    "sort_order": 5
+  },
+  {
+    "slug": "job-search-copilot",
+    "title": "A copilot, not an autopilot.",
+    "summary": "A guarded job-search workflow that finds relevant roles and drafts application packets, while leaving the final decision to a person.",
+    "category": "AI & automation",
+    "tools": [
+      "Node.js",
+      "Python",
+      "Playwright",
+      "Chrome CDP"
+    ],
+    "problem": "Job searches involve repetitive browsing and drafting, but a consequential action such as submitting an application should remain under human control.",
+    "features": [
+      "Handshake browsing through browser automation",
+      "Role scoring and application packet drafts",
+      "Explicit stop before final submission",
+      "Private infrastructure and safety boundaries"
+    ],
+    "contribution": "Built a job-search automation system that scans roles, drafts application material and stops before final submission.",
+    "challenge": "Automation must distinguish preparatory work from irreversible action. The workflow needs a reliable boundary before an application is submitted.",
+    "lessons": "A useful copilot reduces repetitive work without taking away the user\u2019s control over consequential decisions.",
+    "image": "copilot.svg",
+    "github_url": "",
+    "demo_url": "",
+    "course": "",
+    "status": "Private infrastructure",
+    "published": true,
+    "featured": false,
+    "sort_order": 6
+  },
+  {
+    "slug": "course-chatbot",
+    "title": "Chatbot Project",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "AI",
+      "Conversational interfaces"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 7
+  },
+  {
+    "slug": "n8n-agent",
+    "title": "n8n Job Search Agent",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "n8n",
+      "Workflow automation"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 8
+  },
+  {
+    "slug": "langchain-agent",
+    "title": "LangChain Agent",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "Python",
+      "LangChain"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 9
+  },
+  {
+    "slug": "ai-studio-media",
+    "title": "Google AI Studio Media",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "Google AI Studio"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 10
+  },
+  {
+    "slug": "machine-learning",
+    "title": "Game Ratings Machine Learning",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "Python",
+      "scikit-learn"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 11
+  },
+  {
+    "slug": "campus-skillswap",
+    "title": "Campus SkillSwap",
+    "summary": "Course project case study awaiting the original submission and author review.",
+    "category": "AI & automation",
+    "tools": [
+      "Python",
+      "Django"
+    ],
+    "problem": "To be confirmed from the original project.",
+    "features": [],
+    "contribution": "Awaiting William\u2019s description of his contribution.",
+    "challenge": "Awaiting William\u2019s first-person reflection.",
+    "lessons": "Awaiting William\u2019s first-person reflection.",
+    "github_url": "",
+    "demo_url": "",
+    "course": "MIS 4357 \u00b7 AI Principles & Applications",
+    "featured": false,
+    "published": false,
+    "image": "",
+    "status": "Needs project details",
+    "sort_order": 12
+  }
+]
