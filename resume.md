@@ -10,7 +10,7 @@ Waco / Hewitt, TX · will_hall1@baylor.edu · linkedin.com/in/william-hall-70915
 
 ## Summary
 
-Baylor MIS student (B.B.A., May 2027) with a Data Science minor and hands-on experience across analytics, risk, and self-directed infrastructure. Pairs business-systems coursework with real Linux, networking, virtualization, business intelligence, and AI project work. Interested in cybersecurity, systems/infrastructure, IT, and data/BI roles.
+Management Information Systems student at Baylor with a Data Science minor. Builds Power BI reports for Waco Foundation. Previously investigated fraud on the FanDuel account at Support Services Group.
 
 ## Education
 
@@ -21,9 +21,8 @@ Waco, TX · Minor in Data Science · GPA ~3.5
 ## Experience
 
 **AI & Data Reporting**, Waco Foundation — Waco, TX · Part-Time · *2026 – Present*
-- Build Power BI dashboards and reports that turn operational data into clear views for decision-making.
+- Build Power BI dashboards from the foundation’s operational data.
 - Use AI-assisted workflows to organize, clean, and analyze nonprofit data for reporting.
-- Balance part-time reporting work with a full-time MIS course load.
 
 **Fraud Analyst (FanDuel)**, Support Services Group — Waco, TX · *Jul 2025 – Apr 2026*
 - Investigated identity theft, transaction and behavioral anomalies, and AML/compliance cases to protect customer and company assets.

@@ -19,7 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="layout.css"><link rel="stylesheet" href="terminal.css">
 </head>
-<body><a class="skip" href="#main">Skip to content</a>
+<body class="personal"><a class="skip" href="#main">Skip to content</a>
   <div class="bg-grid"></div>
   <div class="bg-gradient"></div>
 
@@ -40,77 +40,19 @@
 
   <main id="main">
     <!-- Hero Section -->
-    <section id="hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <p class="eyeline">01 / Systems portfolio</p><h1><span class="highlight">William<br>Hall.</span></h1>
-          <div class="hero-subtitle">
-            <span>MIS Student · Cybersecurity, Infrastructure & Automation</span>
-            <span class="cursor"></span>
-          </div>
-          <p class="hero-description">
-            Baylor MIS student (May 2027) with hands-on experience in analytics, risk, and
-            self-directed infrastructure. I pair a business-systems background with real Linux,
-            networking, automation, business intelligence, and AI project work.
-          </p>
-          <div class="hero-cta">
-            <a href="projects/" class="btn btn-primary">
-              <span>View Projects</span>
-              <span>→</span>
-            </a>
-            <a href="William_Hall_Resume.pdf" download class="btn btn-secondary">↓ Download Resume</a>
-          </div>
-        </div>
-        <div class="terminal-card">
-          <div class="terminal-header">
-            <span class="terminal-dot red"></span>
-            <span class="terminal-dot yellow"></span>
-            <span class="terminal-dot green"></span>
-            <span class="terminal-title">william@proxmox:~</span>
-          </div>
-          <div class="terminal-body">
-            <div class="terminal-line">
-              <span class="terminal-prompt">$ </span>
-              <span class="terminal-command">neofetch --short</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">OS: </span>
-              <span class="terminal-value">Proxmox VE 8.x</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">Role: </span>
-              <span class="terminal-value">MIS @ Baylor · Grad May 2027</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">Focus: </span>
-              <span class="terminal-value">Security · Infra · Networking · BI · AI</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">Services: </span>
-              <span class="terminal-value">Linux VMs, LLMs, Dashboards, Game Servers</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">Network: </span>
-              <span class="terminal-value">Cloudflare Zero Trust</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-label">Status: </span>
-              <span class="terminal-value">Open to 2027 internships</span>
-            </div>
-            <div class="terminal-line">
-              <span class="terminal-prompt">$ </span>
-              <span class="terminal-command">_</span>
-            </div>
-          </div>
-        </div>
-      </div>
+    <section id="hero" class="cover" aria-labelledby="name">
+      <a class="edge about" href="#experience">About</a>
+      <div class="cover-inner"><h1 id="name">William Hall</h1>
+      <p>I study MIS at Baylor and build reporting tools at Waco Foundation.</p>
+      <div class="cover-links"><a href="resume.html">Résumé</a><a href="https://github.com/willcoded0">GitHub</a></div></div>
+      <a class="edge work" href="projects/">Projects</a><a class="edge contact" href="#contact">Contact</a>
     </section>
 
     <!-- Projects Section -->
     <section id="projects">
       <div class="section-header fade-in">
-        <p class="section-label">// What I've Built</p>
-        <h2 class="section-title">Featured Projects</h2>
+        
+        <h2 class="section-title">Projects</h2>
       </div>
 
       <div class="projects-grid">
@@ -130,11 +72,10 @@
             </div>
           </div>
           <div class="project-content">
-            <span class="featured-badge">01 / INFRASTRUCTURE</span>
+            
             <h3 class="project-title">Proxmox Homelab & Self-Hosted Infrastructure</h3>
             <p class="project-description">
-              A self-directed Proxmox VE environment I run like a small production stack: isolated
-              Linux services, GPU-backed AI workloads, monitoring, backups, and zero-trust remote access.
+              I run my own Proxmox server for Linux services, game servers and a GPU-backed language model. Cloudflare Tunnel gives me remote access without opening ports on my router.
             </p>
             <ul class="feature-list">
               <li>Linux VMs and LXC containers for dashboards, databases, game servers, and AI services</li>
@@ -158,7 +99,7 @@
         <!-- Portfolio AI Assistant -->
         <div class="project-card fade-in">
           <div class="project-image">
-            <span class="index-code">02 / INFERENCE</span>
+            
           </div>
           <div class="project-content">
             <div class="project-tags">
@@ -182,7 +123,7 @@
         <!-- Financial Dashboard -->
         <div class="project-card fade-in">
           <div class="project-image">
-            <span class="index-code">03 / ANALYTICS</span>
+            
           </div>
           <div class="project-content">
             <div class="project-tags">
@@ -206,7 +147,7 @@
         <!-- Job Automation -->
         <div class="project-card fade-in">
           <div class="project-image">
-            <span class="index-code">04 / AUTOMATION</span>
+            
           </div>
           <div class="project-content">
             <div class="project-tags">
@@ -234,8 +175,8 @@
     <!-- Case Studies Section -->
     <section id="case-studies">
       <div class="section-header fade-in">
-        <p class="section-label">// Showing the Work</p>
-        <h2 class="section-title">Engineering Case Studies</h2>
+        
+        <h2 class="section-title">How they work</h2>
       </div>
 
       <div class="case-grid">
@@ -290,7 +231,7 @@
     <!-- Skills Section -->
     <section id="skills">
       <div class="section-header fade-in">
-        <p class="section-label">// Tech Stack</p>
+        
         <h2 class="section-title">Skills & Tools</h2>
       </div>
 
@@ -391,7 +332,7 @@
     <!-- Experience Section -->
     <section id="experience">
       <div class="section-header fade-in">
-        <p class="section-label">// Career Path</p>
+        
         <h2 class="section-title">Experience</h2>
       </div>
 
@@ -444,8 +385,8 @@
     <!-- Contact Section -->
     <section id="contact">
       <div class="section-header fade-in">
-        <p class="section-label">// Let's Connect</p>
-        <h2 class="section-title">Get In Touch</h2>
+        
+        <h2 class="section-title">Contact</h2>
       </div>
 
       <p class="contact-text fade-in">
