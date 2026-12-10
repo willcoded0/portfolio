@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Projects | William Hall</title>
+  <meta name="description" content="William Hall — Baylor MIS student (May 2027) working in analytics and risk, with hands-on Linux, Proxmox homelab, networking, automation, business intelligence, and self-hosted AI projects.">
+  <meta name="author" content="William Hall">
+  <meta name="theme-color" content="#05080f">
+  <link rel="canonical" href="https://willcoded0.github.io/portfolio/projects/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="William Hall | MIS Student · Cybersecurity, Infrastructure & Automation">
+  <meta property="og:description" content="Baylor MIS student with real analytics and risk experience plus hands-on Linux, infrastructure, automation, BI, and AI projects.">
+  <meta property="og:url" content="https://willcoded0.github.io/portfolio/">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../layout.css"><link rel="stylesheet" href="../terminal.css">
+</head>
+<body class="archive"><a class="skip" href="#main">Skip to content</a><nav>
+    <div class="container">
+      <a href="../#hero" class="logo">will@hall:~</a>
+      <ul class="nav-links">
+        <li><a href="../#hero">Home</a></li>
+        <li><a href="./" aria-current="page">Projects</a></li>
+        <li><a href="../#case-studies">Case Studies</a></li>
+        <li><a href="../#skills">Skills</a></li>
+        <li><a href="../#experience">Experience</a></li>
+        <li><a href="../resume.html" target="_blank" rel="noopener">Resume</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav><main id="main"><section id="projects">
+      <div class="section-header fade-in">
+        <p class="section-label">02 / Project directory</p>
+        <h1 class="section-title">Engineering projects</h1>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Featured: Homelab -->
+        <div class="project-card featured-project fade-in">
+          <div class="project-image">
+            <div class="infra-diagram">
+              <div class="infra-node main">Cloudflare Tunnel</div>
+              <div class="infra-connector"></div>
+              <div class="infra-node">Proxmox VE Host</div>
+              <div class="infra-connector"></div>
+              <div class="infra-row">
+                <div class="infra-node">LXC</div>
+                <div class="infra-node">VM</div>
+                <div class="infra-node">AI</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="featured-badge">01 / INFRASTRUCTURE</span>
+            <h3 class="project-title">Proxmox Homelab & Self-Hosted Infrastructure</h3>
+            <p class="project-description">
+              A self-directed Proxmox VE environment I run like a small production stack: isolated
+              Linux services, GPU-backed AI workloads, monitoring, backups, and zero-trust remote access.
+            </p>
+            <ul class="feature-list">
+              <li>Linux VMs and LXC containers for dashboards, databases, game servers, and AI services</li>
+              <li>GPU passthrough for hardware-accelerated Ollama inference and the portfolio chatbot</li>
+              <li>Cloudflare Tunnel / Zero Trust for secure access without router port forwarding</li>
+              <li>Documented runbooks for storage pressure, DNS/DHCP, backups, and service recovery</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Proxmox</span>
+              <span class="project-tag">Linux</span>
+              <span class="project-tag">Cloudflare</span>
+              <span class="project-tag">Networking</span>
+              <span class="project-tag">GPU Passthrough</span>
+            </div>
+            <a href="https://github.com/willcoded0/homelab-infra-proxmox" class="project-link" target="_blank">
+              View Repository
+            </a>
+          </div>
+        </div>
+
+        <!-- Portfolio AI Assistant -->
+        <div class="project-card fade-in">
+          <div class="project-image">
+            <span class="index-code">02 / INFERENCE</span>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Ollama</span>
+              <span class="project-tag">Qwen</span>
+              <span class="project-tag">REST API</span>
+              <span class="project-tag">Cloudflare</span>
+            </div>
+            <h3 class="project-title">Self-Hosted Portfolio AI Assistant</h3>
+            <p class="project-description">
+              This static GitHub Pages site talks to a self-hosted Ollama/Qwen model through a
+              Cloudflare Tunnel proxy. The proxy owns CORS, rate limiting, prompt policy, and output
+              caps, so no model host or token is ever exposed to the browser.
+            </p>
+            <a href="https://github.com/willcoded0/portfolio" class="project-link" target="_blank">
+              View Portfolio Repo
+            </a>
+          </div>
+        </div>
+
+        <!-- Financial Dashboard -->
+        <div class="project-card fade-in">
+          <div class="project-image">
+            <span class="index-code">03 / ANALYTICS</span>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">Plotly</span>
+              <span class="project-tag">Ollama</span>
+            </div>
+            <h3 class="project-title">Financial Analytics Dashboard</h3>
+            <p class="project-description">
+              Local Python/pandas ETL that ingests Capital One and Cash App CSV exports, auto-categorizes
+              transactions, flags duplicates and anomalies, tracks budgets, and renders a self-contained
+              HTML dashboard with an optional local-LLM finance assistant.
+            </p>
+            <a href="https://github.com/willcoded0/financial-dashboard" class="project-link" target="_blank">
+              View Repository
+            </a>
+          </div>
+        </div>
+
+        <!-- Job Automation -->
+        <div class="project-card fade-in">
+          <div class="project-image">
+            <span class="index-code">04 / AUTOMATION</span>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Playwright</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Automation</span>
+            </div>
+            <h3 class="project-title">Handshake Job Application Copilot</h3>
+            <p class="project-description">
+              Built a guarded job-search automation system that scans Handshake through Chrome CDP,
+              scores roles, drafts application packets, queues approvals, and stops before final submission.
+            </p>
+            <span class="project-link" style="color: var(--text-muted);">
+              Private Infrastructure
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- Case Studies Section -->
+    <section id="case-studies">
+      <div class="section-header fade-in">
+        <p class="section-label">// Showing the Work</p>
+        <h2 class="section-title">Engineering Case Studies</h2>
+      </div>
+
+      <div class="case-grid">
+        <article class="case-card fade-in">
+          <p class="case-kicker">AI Infrastructure</p>
+          <h3 class="case-title">Portfolio Assistant: Static Site + Self-Hosted LLM</h3>
+          <p class="case-copy">
+            The portfolio is static GitHub Pages, but the chatbot runs through a homelab-backed Qwen/Ollama service. I separated the browser from the model host with a proxy so secrets, prompt policy, and rate limits stay server-side.
+          </p>
+          <ul class="case-list">
+            <li>Browser calls a public portfolio endpoint instead of direct Ollama access.</li>
+            <li>Cloudflare Tunnel provides HTTPS without exposing home network ports.</li>
+            <li>Proxy owns CORS, request limits, output caps, and portfolio-specific system context.</li>
+            <li>GPU-backed VM keeps inference local while still giving visitors an interactive demo.</li>
+          </ul>
+          <div class="case-proof"><span>GitHub Pages</span><span>Cloudflare Tunnel</span><span>Ollama/Qwen</span><span>Proxy API</span></div>
+        </article>
+
+        <article class="case-card fade-in">
+          <p class="case-kicker">Data Pipeline</p>
+          <h3 class="case-title">Financial Dashboard: Local ETL + Anomaly Detection</h3>
+          <p class="case-copy">
+            The finance dashboard converts raw bank exports into a self-contained analytics page, with the pipeline doing categorization and analysis before the browser ever opens the report.
+          </p>
+          <ul class="case-list">
+            <li>Ingests multiple CSV formats and normalizes them into one transaction model.</li>
+            <li>Uses keyword rules for repeatable categorization instead of hand-editing every row.</li>
+            <li>Flags duplicate transfers, recurring charges, category anomalies, budgets, and top merchants.</li>
+            <li>Embeds output into a portable HTML report with optional local Ollama assistant context.</li>
+          </ul>
+          <div class="case-proof"><span>Python</span><span>Pandas</span><span>Plotly</span><span>Local-first</span></div>
+        </article>
+
+        <article class="case-card fade-in">
+          <p class="case-kicker">Homelab Reliability</p>
+          <h3 class="case-title">Proxmox Homelab: Secure Services and Recovery Runbooks</h3>
+          <p class="case-copy">
+            The homelab is treated like a small production environment: isolated services, Cloudflare Access, backups, documentation, and recovery procedures for when something breaks.
+          </p>
+          <ul class="case-list">
+            <li>Runs Linux VMs/LXCs for dashboards, AI services, game servers, DNS, and storage-backed apps.</li>
+            <li>Uses Cloudflare Tunnel/Zero Trust instead of router port forwarding.</li>
+            <li>Documents fixes for storage pressure, Docker-in-LXC, Pi-hole DHCP/DNS, and GPU passthrough.</li>
+            <li>Maintains practical runbooks so fixes are repeatable rather than one-off terminal history.</li>
+          </ul>
+          <div class="case-proof"><span>Proxmox VE</span><span>LXC/KVM</span><span>ZFS/LVM</span><span>Cloudflare Zero Trust</span></div>
+        </article>
+      </div>
+    </section>
+
+
+    </main><footer><a href="../">← William Hall / Home</a></footer></body></html>
